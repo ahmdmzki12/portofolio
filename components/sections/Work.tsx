@@ -7,6 +7,7 @@ export default function Work() {
   const p1 = projects.find((p) => p.id === 1)
   const p2 = projects.find((p) => p.id === 2)
   const p3 = projects.find((p) => p.id === 3)
+  const p4 = projects.find((p) => p.id === 4)
 
   return (
     <section id="work" className="py-24 px-5 md:px-8 max-w-[1280px] mx-auto bg-bg">
@@ -49,6 +50,15 @@ export default function Work() {
             )}
           </div>
         </div>
+
+        {/* Row 3: Coolspace - Full Width */}
+        {p4 && (
+          <WorkCard
+            project={p4}
+            height="h-[320px] md:h-[480px]"
+            data-cursor="card"
+          />
+        )}
       </div>
     </section>
   )

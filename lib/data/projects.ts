@@ -52,4 +52,17 @@ export const projects: Project[] = [
     slug: 'websentinel',
     image: '/websentinel.webp',
   },
+  {
+    id: 4,
+    title: 'Coolspace',
+    category: 'Service Booking Web',
+    year: '2026',
+    description: 'An AC cleaning and maintenance service booking platform featuring transparent pricelists, service packages, and instant WhatsApp ordering.',
+    url: 'https://coolspace.my.id',
+    techStack: ['Tailwind CSS', 'JavaScript'],
+    gradient: 'linear-gradient(135deg, #E0E8F4 0%, #C4D0E8 100%)',
+    gradientDark: 'linear-gradient(135deg, #1A1F2E 0%, #1F2538 100%)',
+    slug: 'coolspace',
+    image: '/coolspace.png',
+  },
 ]
